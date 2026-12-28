@@ -1,0 +1,16 @@
+@extends('layouts.app')
+
+@section('content')
+  @include('partials.sections.hero')
+  @include('partials.sections.categories')
+  @include('partials.sections.best')
+  @include('partials.sections.new')
+  @include('partials.sections.gifts')
+  @include('partials.sections.brands')
+  @include('partials.sections.budget')
+  @include('partials.sections.commit')
+  @include('partials.sections.reviews')
+  @include('partials.sections.journal')
+  @include('partials.sections.faq')
+  @include('partials.sections.skyline')
+@endsection
