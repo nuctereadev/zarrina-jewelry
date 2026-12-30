@@ -78,8 +78,10 @@ class VercelRuntime
             'APP_SERVICES_CACHE' => $tmp.'/bootstrap/services.php',
             'VIEW_COMPILED_PATH' => $tmp.'/storage/framework/views',
             'LOG_CHANNEL' => 'stderr',
-            'CACHE_STORE' => 'file',
+            'CACHE_STORE' => 'array',
             'SESSION_DRIVER' => 'cookie',
+            'APP_KEY' => DemoSandbox::APP_KEY_FALLBACK,
+            'APP_LOCALE' => 'fa',
             'DB_CONNECTION' => 'sqlite',
         ];
 
